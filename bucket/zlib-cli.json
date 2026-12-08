@@ -1,0 +1,33 @@
+{
+    "version": "0.0.16",
+    "description": "A command-line tool for Z-Library to search, download, send to Kindle, and integrate with AI agents.",
+    "homepage": "https://zlib.heartleo.dev/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_windows_x86_64.zip",
+            "hash": "4f3126275f654890176f6d1c07b5ab18ddfbf03546304cbdd68b71152e9d1c49"
+        },
+        "arm64": {
+            "url": "https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_windows_arm64.zip",
+            "hash": "07f6c34fca6a0358aab07d26049a6aca0a94e822ef4308fdb7dd95d0fa61a7e4"
+        }
+    },
+    "bin": "zlib.exe",
+    "checkver": {
+        "github": "https://github.com/heartleo/zlib"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/heartleo/zlib/releases/download/v$version/zlib_$version_windows_x86_64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/heartleo/zlib/releases/download/v$version/zlib_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
