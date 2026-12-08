@@ -1,6 +1,6 @@
 {
     "homepage": "https://gstreamer.freedesktop.org/",
-    "version": "1.28.7",
+    "version": "1.28.9",
     "description": "Open-source multimedia framework core library",
     "license": {
         "identifier": "LGPL-2.1",
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gstreamer.freedesktop.org/data/pkg/windows/1.28.7/msvc/gstreamer-1.0-msvc-x86_64-1.28.7.exe",
-            "hash": "032fc6062b8539838fc8da22589cb9b24c5d820baa7f8cc160af9ea08395badf"
+            "url": "https://gstreamer.freedesktop.org/data/pkg/windows/1.28.9/msvc/gstreamer-1.0-msvc-x86_64-1.28.9.exe",
+            "hash": "ce4008705e8c6fe92803535b82fb3d6551e183f438e6ef26682ac4d0aca61076"
         },
         "32bit": {
-            "url": "https://gstreamer.freedesktop.org/data/pkg/windows/1.28.7/msvc/gstreamer-1.0-msvc-x86-1.28.7.exe",
-            "hash": "8e72dfcbeb8558bdd02824cae1e9acc9a11757743135ba167dffecfabce46697"
+            "url": "https://gstreamer.freedesktop.org/data/pkg/windows/1.28.9/msvc/gstreamer-1.0-msvc-x86-1.28.9.exe",
+            "hash": "66f01382822a208774b7cf555515ec55f26658ebfa12c461d4512ff31c0643a7"
         },
         "arm64": {
-            "url": "https://gstreamer.freedesktop.org/data/pkg/windows/1.28.7/msvc/gstreamer-1.0-msvc-arm64-1.28.7.exe",
-            "hash": "eb8bd2547d52a96c570f82b0c581fa5a8992f672aba7fb9668370536f203d1f8"
+            "url": "https://gstreamer.freedesktop.org/data/pkg/windows/1.28.9/msvc/gstreamer-1.0-msvc-arm64-1.28.9.exe",
+            "hash": "53cc68ab3cd2b19af93acd0d197790ee1fd5a9f5e200afa2a48ca40fa4ae029a"
         }
     },
     "bin": [

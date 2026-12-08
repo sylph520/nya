@@ -1,5 +1,5 @@
 {
-    "version": "5.8.2",
+    "version": "5.14.4",
     "description": "Portable global search and productivity launcher for Windows",
     "homepage": "https://github.com/Lertaro/Lertaro",
     "license": "MIT",
@@ -24,8 +24,8 @@ start \"\" \"Lertaro.App.exe\" %*
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.8.2/Lertaro-Portable.zip",
-            "hash": "42e81a69be881789b0b25ca48179826108ffd94d082f5845b43fe88b0da37d36",
+            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.4/Lertaro-Portable.zip",
+            "hash": "bfc07828883d0cbb1188f2e9dcab3b086239cd0566151c8e39e7239149153ae0",
             "bin": [
                 [
                     "lertaro.cmd",
@@ -34,8 +34,8 @@ start \"\" \"Lertaro.App.exe\" %*
             ]
         },
         "arm64": {
-            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.8.2/Lertaro-Portable-arm64.zip",
-            "hash": "f6ea34186ca5e67921b3b52ef2bf1a93b1b48452440aec80bb197113caa24cde",
+            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.4/Lertaro-Portable-arm64.zip",
+            "hash": "d97ff78e22175b0c6a960c9aa01c9a9e280f34f084d8349b4767e16e45f961bf",
             "bin": [
                 [
                     "lertaro.cmd",
