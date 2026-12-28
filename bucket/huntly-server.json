@@ -1,10 +1,10 @@
 {
-    "version": "0.6.6",
+    "version": "0.6.9",
     "description": "Huntly, information management tool, rss reader, automatic saving browsed contents include tweets, github stars management tool. ----> this is the server jar",
     "license": "Apache-2.0",
     "homepage": "https://github.com/lcomplete/huntly",
-    "url": "https://github.com/lcomplete/huntly/releases/download/v0.6.6/huntly-server-0.6.6.jar",
-    "hash": "0c582280a8fcf86ac25161c151b6fe3611892a8def51e401dbf493b587eb43ab",
+    "url": "https://github.com/lcomplete/huntly/releases/download/v0.6.9/huntly-server-0.6.9.jar",
+    "hash": "a0db7ecd48898f41f1f6fe368b1a65aa1a92aeaf562322e6e7f6c62e30f4415a",
     "checkver": "github",
     "bin": [
         [
